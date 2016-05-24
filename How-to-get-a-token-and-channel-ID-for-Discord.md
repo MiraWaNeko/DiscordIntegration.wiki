@@ -1,4 +1,3 @@
-# How to get a token and channel ID for Discord
 This short guide describes how to get a token and channel ID for Discord in a few steps.
 
 ## Create an application in Discord's system
