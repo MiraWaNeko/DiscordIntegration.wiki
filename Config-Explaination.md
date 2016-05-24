@@ -1,4 +1,3 @@
-# Config Explaination
 Here you can see a description of the config file.  
 The config is located at *mcroot*/config/Chikachi/ChikachiDiscord.json  
 **Note:** This config can NOT be used, unless all the comments are removed
