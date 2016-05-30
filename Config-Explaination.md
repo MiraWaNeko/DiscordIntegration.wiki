@@ -23,7 +23,8 @@ The config is located at *mcroot*/config/Chikachi/ChikachiDiscord.json
                 "enabled": false,
                 "roles": [],
                 "aliases": []
-            }
+            },
+            "custom": [] // Add your custom commands to this array - Read about Custom Commands by clicking on the link in the menu to the right
         }
     },
     "messages": {
