@@ -31,7 +31,8 @@ The config is located at *mcroot*/config/Chikachi/ChikachiDiscord.json
         "discord": {
             "chat": { // Minecraft => Discord chat messages
                 "enabled": true,
-                "message": "<__%USER%__> %MESSAGE%"
+                "message": "<__%USER%__> %MESSAGE%",
+                "relaySayCommand": true // Send /say messages to Discord
             },
             "death": { // Minecraft deaths messages
                 "enabled": true,
@@ -39,7 +40,7 @@ The config is located at *mcroot*/config/Chikachi/ChikachiDiscord.json
             },
             "achievement": { // Minecraft achievements messages
                 "enabled": true,
-                "message": "Congrats to __%USER%__ for earning the achievement **[%ACHIEVEMENT%]**"
+                "message": "Congrats to __%USER%__ for earning the achievement **[%ACHIEVEMENT%]** (%DESCRIPTION%)"
             },
             "join": { // Player joins the Minecraft server
                 "enabled": true,
