@@ -9,6 +9,7 @@ The config is located at *mcroot*/config/Chikachi/ChikachiDiscord.json
         "token": "", // This is the token for the Discord Bot
         "channel": "", // ID of the Discord channel, the bot should put the message
         "commands": {
+            "prefix": "!" // Change the prefix for commands
             "online": { // Command that tells which players are online on the Minecraft server (!online)
                 "enabled": true,
                 "roles": [], // Names of roles that can execute this, if empty, everyone can use it
