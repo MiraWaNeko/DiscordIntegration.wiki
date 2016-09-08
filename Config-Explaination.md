@@ -69,7 +69,8 @@ The config is located at *mcroot*/config/Chikachi/DiscordIntegration.json
                 "enabled": true,
                 "message": "<%USER%> %MESSAGE%",
                 "maxLength": -1, // Max length of messages, will be truncated to length if longer
-                "usernameColor": "red" // Color of the username
+                "usernameColor": "red", // Color of the username, ignored if customFormatting is enabled
+                "customFormatting": false // Be able to use in-game formatting and make links from Discord clickable
             }
         }
     },
