@@ -2,7 +2,7 @@ Here you can see a description of the config file.
 The config is located at *mcroot*/config/Chikachi/DiscordIntegration.json  
 **Note:** This config can NOT be used, unless all the comments are removed
 
-### Explaination of config
+### Explanation of config
 ```javascript
 {
     "discord": {
