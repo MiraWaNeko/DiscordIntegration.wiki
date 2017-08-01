@@ -59,6 +59,9 @@ The config is located at *mcroot*/config/Chikachi/DiscordIntegration.json
       "channels": { // Define specific settings for channels
         "123456789012345678": { // Specific settings for channel with ID 123456789012345678
 
+        },
+        "123456789012345679": { // Specific settings for channel with ID 123456789012345679
+          "webhook": "" // Webhook URL for this channel
         }
       }
     }
