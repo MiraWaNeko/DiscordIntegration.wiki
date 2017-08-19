@@ -9,6 +9,7 @@ The config is located at *mcroot*/config/Chikachi/DiscordIntegration.json
     "token": "", // This is the token for the Discord Bot
     "ignoresBots": true, // Should DiscordIntegration ignore Discord bots
     "ignoresUsers": [], // Define IDs of Discord users to ignore
+    "allowLinking": true, // Enable the linking commands
     "channels": {
       "generic": { // Default settings for all channels
         "commandPrefix": "!", // Prefix for commands
@@ -124,7 +125,15 @@ The config is located at *mcroot*/config/Chikachi/DiscordIntegration.json
 
         }
       }
+    },
+    "integrations": {
+      "dynmapEnabled": true // Enable relay of chat messages on Dynmap to Discord
     }
+  },
+  "imc": { // Settings for IMC (Inter Mod Communications), other mods can use this to send messages to Discord and receive messages from Discord
+    "enabled": true, // Enable IMC
+    "mode": "whitelist", // Either "whitelist" (mods on the list is able to use IMC) or "blacklist" (mods on the list is NOT able to use IMC)
+    "list": [] // List of mods
   }
 }
 ```
