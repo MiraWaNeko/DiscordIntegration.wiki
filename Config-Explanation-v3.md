@@ -48,11 +48,11 @@ The config is located at *mcroot*/config/Chikachi/DiscordIntegration.json
             "enabled": true
           }, {
             "name": "kick",
-            "command": "kick %1%", // !kick User Because I can => /kick User
+            "command": "kick {ARG_1}", // !kick User Because I can => /kick User
             "enabled": false
           }, {
             "name": "ban",
-            "command": "ban %args%", // !ban User Because I can => /ban User Because I can
+            "command": "ban {ARGS}", // !ban User Because I can => /ban User Because I can
             "enabled": false
           }
         ]
