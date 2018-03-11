@@ -6,7 +6,8 @@ To send a message to Discord, you send a NBTTagCompound message with the key `se
 ```java
 NBTTagCompound sendDiscordMessageTagCompound = new NBTTagCompound();
 sendDiscordMessageTagCompound.setString("message", "Hello Discord");
-FMLInterModComms.sendRuntimeMessage(this, "DiscordIntegration", "sendMessage", sendDiscordMessageTagCompound);
+sendDiscordMessageTagCompound.setLong("channel", 323197486179287041);
+FMLInterModComms.sendRuntimeMessage(this, "discordintegration", "sendMessage", sendDiscordMessageTagCompound);
 ```
 
 The message on Discord will be prefixed with `[YourModNameHere]`.
@@ -15,26 +16,46 @@ The message on Discord will be prefixed with `[YourModNameHere]`.
 To begin listening for Discord events, you simply send a string message with the key `registerListener` to DiscordIntegration.
 
 ```java
-FMLInterModComms.sendRuntimeMessage(this, "DiscordIntegration", "registerListener", "");
+FMLInterModComms.sendRuntimeMessage(this, "discordintegration", "registerListener", "");
 ```
 
 To stop listening for events, you simply send a string message with the key `unregisterListener`.
 
 ```java
-FMLInterModComms.sendRuntimeMessage(this, "DiscordIntegration", "unregisterListener", "");
+FMLInterModComms.sendRuntimeMessage(this, "discordintegration", "unregisterListener", "");
 ```
 
 ## Events
-I document the NBTTagCompound in JSON format until I find a better way to document them.
+Documented in JSON format until I find a better way to document them.
 
 ### Chat message
 ```js
 {                              // NBTTagCompound
-    "type": "message",         // String
-    "user": {                  // NBTTagCompound
-        "id": "1234567890",    // String
-        "username": "Chikachi" // String
-    },
-    "message": "Hello World"   // String
+  "type": "message",           // String
+  "user": {                    // NBTTagCompound
+    "id": "86368887284719616", // String
+    "username": "Chikachi",    // String
+    "discriminator": "0001"    // String
+  },
+  "message": "Hello World"     // String
+}
+```
+
+## Response
+Responses are sent with either `success` or `error` as key.
+
+### Success example
+```js
+{                            // NBTTagCompound
+  "method": "sendMessage",   // String
+  "message": "Sent"          // String
+}
+```
+
+### Error example
+```js
+{                               // NBTTagCompound
+  "method": "sendMessage",      // String
+  "message": "Missing channel"  // String
 }
 ```
