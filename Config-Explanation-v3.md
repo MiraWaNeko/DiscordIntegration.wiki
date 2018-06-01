@@ -2,6 +2,30 @@ Here you can see a description of the config file.
 The config is located at *mcroot*/config/Chikachi/DiscordIntegration.json  
 **Note:** This config can NOT be used, unless all the comments are removed
 
+### Quickstart config
+
+```javascript
+{
+  "discord": {
+    "token": "abcdefghijklm.nopqrstuvwx-yz0123456789"
+    "channels": {
+      "channels": {
+        "12345678901234567890": {}
+      }
+    }
+  },
+  "minecraft": {
+    "dimensions": {
+      "generic": {
+        "discordChannel": [
+          12345678901234567890
+        ]
+      }
+    }
+  }
+}
+```
+
 ### Explanation of config
 ```javascript
 {
