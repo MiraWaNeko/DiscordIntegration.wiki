@@ -7,7 +7,7 @@ The config is located at *mcroot*/config/Chikachi/DiscordIntegration.json
 ```javascript
 {
   "discord": {
-    "token": "abcdefghijklm.nopqrstuvwx-yz0123456789"
+    "token": "abcdefghijklm.nopqrstuvwx-yz0123456789",
     "channels": {
       "channels": {
         "12345678901234567890": {}
