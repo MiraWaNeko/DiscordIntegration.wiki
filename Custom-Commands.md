@@ -6,7 +6,7 @@ Any response to this command is then returned into the chat.
 ## How to add a custom command?
 To add a custom command, simply add it to the config file.
 
-```json```
+```json
 "custom": [
     {
         "name": "kick",
