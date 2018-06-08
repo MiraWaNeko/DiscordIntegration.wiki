@@ -101,7 +101,7 @@ The config is located at *mcroot*/config/Chikachi/DiscordIntegration.json
         "chatPrefix": "", // Chat prefix
         "canMentionUsers": true, // Allow Minecraft players to mention Discord members
         "canMentionRoles": true, // Allow Minecraft players to mention Discord roles
-        "discordChannel": [], // ID(s) of the Discord channel(s), the bot should put the message
+        "discordChannel": [], // ID(s) of the Discord channel(s)(Integer), the bot should put the message
         "relayAchievements": true, // Send a message (configurable below) when a player earns an achievement
         "relayChat": true, // Send a message (configurable below) when a player sends a chat message
         "relayCommands": true, // Send a message (configurable below) when a player tries to execute a command
