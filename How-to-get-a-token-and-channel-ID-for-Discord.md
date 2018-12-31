@@ -9,14 +9,14 @@ Simply press on the "Create An Application" button.
 Give the application a name, this should be the name you want your bot on Discord to have.  
 ![Screenshot](https://i.imgur.com/n8USolW.png)
 
-Create the actual Discord bot user by clicking on "Create a Bot User".  
-![Screenshot](https://chikachi.net/ChikachiDiscord/wiki/discord-token-3.png)
+This will then allow you to create a Bot for the application this can be done by going into the Bot section on the left, and clicking Add Bot   
+![Screenshot](https://i.imgur.com/oXxPlmp.png)
 
-You can now click on the link beside Token under Bot User to see your bot token.  
-![Screenshot](https://chikachi.net/ChikachiDiscord/wiki/discord-token-4.png)
+From here you can Reveal and Copy the Token which is needed for the config file
+![Screenshot](https://i.imgur.com/dHUrdXM.png)
 
 ## Add your new Discord bot user to your Discord server/guild
-On the application page, you can see a "Client/Application ID".  
+Under the General Information tab, you can see a "Client ID".  
 Replace CLIENT_ID in the following URL and go to the page.  
 `https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID&scope=bot&permissions=3072`
 
