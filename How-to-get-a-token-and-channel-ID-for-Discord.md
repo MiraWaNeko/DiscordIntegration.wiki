@@ -3,11 +3,11 @@ This short guide describes how to get a token and channel ID for Discord in a fe
 ## Create an application in Discord's system
 Go to their [Developer site](https://discordapp.com/developers/applications/me) and create an application.  
 If you aren't logged in, it will send you to the login page.  
-Simply press on the "New Application" button.  
-![Screenshot](https://chikachi.net/ChikachiDiscord/wiki/discord-token-1.png)
+Simply press on the "Create An Application" button.  
+![Screenshot](http://i.imgur.com/WdHM5pV.png)
 
 Give the application a name, this should be the name you want your bot on Discord to have.  
-![Screenshot](https://chikachi.net/ChikachiDiscord/wiki/discord-token-2.png)
+![Screenshot](https://i.imgur.com/n8USolW.png)
 
 Create the actual Discord bot user by clicking on "Create a Bot User".  
 ![Screenshot](https://chikachi.net/ChikachiDiscord/wiki/discord-token-3.png)
