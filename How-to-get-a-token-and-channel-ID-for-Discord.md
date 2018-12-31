@@ -38,7 +38,7 @@ There are 3 areas that need editing
 
 First off at the top is where you add your Bot Token (Line 2 if using Notepad++)
 ```json
-    "token": "MTg0NTgwMDM3MTA4OTU3MTg0.CiWfDg.BjBlg3mIUb26HPkEu7aJG5uB6CY",
+    "token": "NTI5MzI1MzY4OTAyMDI1MjI3.DwvNFQ.5aNKUvYlAKqKKq6UJ1fRiARKNXQ",
 ```
 Then on the Channels section (this is the one on line 19 if using Notepad++) and looks like this around it
 ```json
