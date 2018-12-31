@@ -34,7 +34,27 @@ If you don't have the config file, start the server with the mod installed, and 
 Insert the bot token and channel ID in to the config.
 
 ### Snippet example of config file
+There are 3 areas that need editing
+
+First off at the top is where you add your Bot Token (Line 2 if using Notepad++)
 ```json
     "token": "MTg0NTgwMDM3MTA4OTU3MTg0.CiWfDg.BjBlg3mIUb26HPkEu7aJG5uB6CY",
-    "channel":  "176713290007838720",
+```
+Then on the Channels section (this is the one on line 19 if using Notepad++) and looks like this around it
+```json
+          },
+      "channels": {}
+    }
+```
+the channel ID needs to be added as follows (This requires adding extra "{}" and a ":" to the file.
+```json
+ },
+      "channels": {
+	  "1233456789": {
+	   }
+	  }
+```
+Then finally down in the minecraft section there is also another line noted as discordChannel (Line 40 using Notepad++)
+```json
+        "discordChannel": [1233456789],
 ```
