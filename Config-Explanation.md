@@ -1,7 +1,7 @@
 Here you can see a description of the config file.  
 The config is located at *mcroot*/config/Chikachi/DiscordIntegration.json  
 **Note:** This config can NOT be used, unless all the comments are removed
-## Using a older version? You can find the older version of this document here: [Legacy](https://github.com/Chikachi/DiscordIntegration/wiki/Legacy)
+### Using a older version? You can find the earlier version of this document here: [Legacy](https://github.com/Chikachi/DiscordIntegration/wiki/Legacy)
 ### Quickstart config
 
 ```javascript
