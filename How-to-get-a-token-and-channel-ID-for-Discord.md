@@ -15,6 +15,9 @@ This will then allow you to create a Bot for the application this can be done by
 From here you can Reveal and Copy the Token which is needed for the config file
 ![Screenshot](https://i.imgur.com/dHUrdXM.png)
 
+Then scroll down to enable Server Members Intent
+![Screenshot](https://i.imgur.com/eldFy4x.png)
+
 ## Add your new Discord bot user to your Discord server/guild
 Under the General Information tab, you can see a "Client ID".  
 Replace CLIENT_ID in the following URL and go to the page.  
